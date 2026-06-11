@@ -1,0 +1,6 @@
+{
+  "name": "부모님 안부 케어",
+  "description": "고령 부모님의 스마트폰 사용 활동 감지, 약 복용 체크, 실시간 위치 확인 및 응급 상황 알림을 지원하는 자녀 연동형 돌봄 서비스입니다.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

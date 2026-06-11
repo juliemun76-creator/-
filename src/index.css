@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-natural-bg: #F9F7F2;
+  --color-natural-card: #ffffff;
+  --color-natural-text-rich: #2D2C29;
+  --color-natural-text-muted: #8C8984;
+  --color-natural-text-dark: #3E3D39;
+  
+  --color-nature-sage: #5A6C57;
+  --color-nature-border: #E5E1DA;
+  --color-nature-border-deep: #DED9CF;
+  --color-nature-tint: #F1EDE4;
+  
+  --color-nature-warning-bg: #FFF4F2;
+  --color-nature-warning-border: #FFE0D9;
+  --color-nature-warning-red: #D64545;
+  --color-nature-warning-accent: #FF6B6B;
+}
+
+/* Custom glow borders to simulate gorgeous device styles */
+.glow-parent-ring {
+  box-shadow: 0 0 40px rgba(90, 108, 87, 0.15);
+  border-color: #DED9CF !important;
+}
+
+.glow-child-ring {
+  box-shadow: 0 0 40px rgba(45, 44, 41, 0.2);
+  border-color: #2D2C29 !important;
+}
+
